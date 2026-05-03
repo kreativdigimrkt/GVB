@@ -1,0 +1,127 @@
+{
+  "theme": "dark",
+  "archetype": "Electric & Neon / Jewel & Luxury Hybrid (Archetype 7/5)",
+  "colors": {
+    "background": "#050505",
+    "surface": "#121212",
+    "surface_glass": "rgba(10, 10, 10, 0.6)",
+    "primary_gradient": "linear-gradient(135deg, #9D4CDD 0%, #3B82F6 100%)",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "accent_purple": "#9D4CDD",
+    "accent_blue": "#3B82F6"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Unbounded, Cabinet Grotesk, sans-serif",
+      "weights": ["400", "700", "900"],
+      "strategy": "Wide, geometric display font for high-impact creative agency vibe. Use tight tracking."
+    },
+    "body": {
+      "font_family": "Outfit, sans-serif",
+      "weights": ["300", "400", "500"],
+      "strategy": "Clean, modern sans-serif for high legibility in dark mode."
+    },
+    "scales": {
+      "h1": "text-5xl md:text-6xl+ tracking-tighter font-black",
+      "h2": "text-3xl md:text-4xl tracking-tight font-bold",
+      "h3": "text-xl md:text-2xl font-semibold",
+      "body": "text-base leading-relaxed text-zinc-400",
+      "overline": "text-sm uppercase tracking-[0.2em] text-blue-400 font-bold"
+    }
+  },
+  "spacing_and_layout": {
+    "strategy": "Generous Spacing Philosophy with Tetris Bento Grids",
+    "sections": "py-24 md:py-32",
+    "containers": "max-w-7xl mx-auto px-6 lg:px-8",
+    "grid_mode": "MODE A: THE 'TETRIS' GRID. Asymmetry, Visual Tension. Base Grid: grid-cols-1 md:grid-cols-12 gap-8.",
+    "cards": "p-8 rounded-2xl border border-white/10 bg-[#121212]/80 backdrop-blur-sm hover:border-purple-500/50 transition-all duration-300"
+  },
+  "visual_enhancers": {
+    "glassmorphism": "Used for Sticky Header: backdrop-blur-xl bg-black/60 with 1px border-white/10.",
+    "borders": "The 'Tracing Beam' effect for high-conversion Service Cards. Hover states trigger a subtle purple/blue glow.",
+    "textures": "Grain overlay to kill the digital flatness and give a cinematic, moody feel. Use grain noise sparingly.",
+    "gradients": "Text gradients using bg-clip-text (bg-gradient-to-r from-[#9D4CDD] to-[#3B82F6]) for key headlines. Avoid full-screen generic gradients."
+  },
+  "components": {
+    "header": "Sticky nav with glassmorphism (z-50). Left: Logo. Center: Services, Work, About, Contact. Right: 'Get Started' button.",
+    "hero": "Full screen (min-h-screen). Background: dark abstract image + noise overlay + gradient vignette. Text: H1 with gradient accent. Primary CTA + 'View Work' secondary outline CTA.",
+    "services_overview": "Bento grid (Tetris mode). Large card for Digital Marketing, large card for Graphic Design. Incorporate lucide-react icons. Link to detailed services page.",
+    "case_studies": "Grid of 4 large cards. Image at top (zoom on hover via overflow-hidden group-hover:scale-105), title, and services provided below. Use mockups provided.",
+    "global_reach": "Section featuring holographic globe image/visual. Stats: USA, Australia, New Zealand, Worldwide. Massive glowing text behind it.",
+    "contact": "Detailed form (Shadcn Form/Input) and contact info (Email, Phone, Socials). WhatsApp floating button fixed bottom-right.",
+    "services_page": "Detailed sub-page outlining each specific service. Uses alternating left/right layout or vertical timeline approach with deep dive on deliverables.",
+    "footer": "Massive spacing py-24. Huge 'GrowVibe Digitals' text at bottom (opacity-10). Links, Socials."
+  },
+  "motion_and_interactions": {
+    "scrolling": "Smooth scroll using Lenis.",
+    "entrance": "Framer Motion for staggered fade-up on scroll (y: 20, opacity: 0).",
+    "hover_states": "Cards lift slightly (-translate-y-1), images scale up (scale-105).",
+    "button": "Primary button gets a hover:saturate-150 and slight glow (shadow-[0_0_15px_rgba(157,76,221,0.5)])."
+  },
+  "accessibility": {
+    "contrast": "Ensure white/gray text meets 4.5:1 ratio against #050505.",
+    "focus": "focus-visible:ring-2 focus-visible:ring-purple-500 focus-visible:outline-none",
+    "data_testids": "All interactive elements MUST have data-testid attributes (e.g., 'hero-cta-button', 'nav-services-link', 'contact-submit-button')."
+  },
+  "media": {
+    "brand_logo": {
+      "url": "https://customer-assets.emergentagent.com/job_3aa308d0-c6ad-4a85-a1dd-eaba8d5d23d0/artifacts/m76wkqs3_686550219_122131265463154476_9121399968560201348_n-removebg-preview.png",
+      "description": "GrowVibe Digitals purple-to-blue gradient logo on transparent/black.",
+      "category": "header, footer"
+    },
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1777018121112-e08c2db19386?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMHB1cnBsZSUyMGJsdWUlMjBsaWdodCUyMHRyYWlsc3xlbnwwfHx8fDE3Nzc3ODU1NzB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract streaks of pink and blue light. Apply heavy black overlay (bg-black/70) so text is readable.",
+      "category": "hero"
+    },
+    "service_digital_marketing": {
+      "url": "https://images.unsplash.com/photo-1671488618997-dfab26d9d48e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjBtYXJrZXRpbmclMjBncmFwaCUyMGRhcmt8ZW58MHx8fHwxNzc3Nzg1NTcwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract black and white wave.",
+      "category": "services_section"
+    },
+    "service_graphic_design": {
+      "url": "https://images.unsplash.com/photo-1775475668658-c7eb89fdf051?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHw0fHxjcmVhdGl2ZSUyMGRlc2lnbiUyMHN0dWRpbyUyMGRhcmt8ZW58MHx8fHwxNzc3Nzg1NTcwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract colorful light reflections.",
+      "category": "services_section"
+    },
+    "global_reach_globe": {
+      "url": "https://images.unsplash.com/photo-1752801522906-a93a6f0230b5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwyfHxkYXJrJTIwaG9sb2dyYXBoaWMlMjBnbG9iZXxlbnwwfHx8fDE3Nzc3ODU1NzB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Colorful globe floating in darkness.",
+      "category": "global_reach_section"
+    },
+    "client_mockup_1": {
+      "url": "https://images.unsplash.com/photo-1752391873033-839ff56ff6c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwyfHxkYXJrJTIwbW9kZXJuJTIwY3JlYXRpdmUlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzc3Nzg1NTU2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Laptop illuminated by colorful light in darkness. Use for PostMark Postal.",
+      "category": "case_studies"
+    },
+    "client_mockup_2": {
+      "url": "https://images.unsplash.com/photo-1765539160785-e7953620488f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxkYXJrJTIwbW9kZXJuJTIwY3JlYXRpdmUlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzc3Nzg1NTU2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Man working on computer with neon sign. Use for Idealagi.",
+      "category": "case_studies"
+    },
+    "client_mockup_3": {
+      "url": "https://images.unsplash.com/photo-1621111848501-8d3634f82336?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMGRlc2lnbiUyMHN0dWRpbyUyMGRhcmt8ZW58MHx8fHwxNzc3Nzg1NTcwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Silver iMac in dark studio. Use for Progresshire.",
+      "category": "case_studies"
+    },
+    "client_mockup_4": {
+      "url": "https://images.unsplash.com/photo-1777229581223-d0c543541a03?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwzfHxkYXJrJTIwbW9kZXJuJTIwY3JlYXRpdmUlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzc3Nzg1NTU2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Dark walls with scattered glowing circles. Use for Turkishnoice.",
+      "category": "case_studies"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' for all iconography.",
+    "Install 'framer-motion' for all entrance animations and hover effects.",
+    "Install '@studio-freight/lenis' for smooth scrolling.",
+    "Install and setup 'react-router-dom' for the Home page (/) and detailed Services page (/services).",
+    "Build custom HTML/Tailwind structures for the layout. Do not rely heavily on Shadcn Card components; use raw divs with the defined 'cards' styling.",
+    "For forms (Contact), use Shadcn UI Form and Input components, heavily customized to match the dark theme (bg-[#121212] border-white/10 text-white).",
+    "The Hero image must have a heavy gradient overlay (e.g., bg-gradient-to-b from-black/50 to-[#050505]) so it blends perfectly into the next section.",
+    "Import Unbounded and Outfit fonts via Google Fonts in index.html or global css. DO NOT use Inter.",
+    "Never use pure black #000000; use the specified #050505 background.",
+    "Create the WhatsApp floating button component using a lucide-react icon, fixed to the bottom right."
+  ]
+}
